@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+temp_hash.txt
+*.pot
+.DS_Store
+
+# data + notebooks
+data/
+.ipynb_checkpoints/
